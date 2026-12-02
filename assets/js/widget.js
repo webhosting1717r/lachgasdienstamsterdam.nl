@@ -1,7 +1,7 @@
 /* Lachgas Dienst Amsterdam — shared behaviour: floating WhatsApp button,
    mobile nav toggle, header elevation, deferred font swap, contact form. */
 (function () {
-  var WHATSAPP_NUMBER = '31684570611';
+  var WHATSAPP_NUMBER = '31684626182';
   var WHATSAPP_TEXT = encodeURIComponent('Hoi, ik wil graag lachgas bestellen in Amsterdam.');
 
   function el(tag, attrs) {

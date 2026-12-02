@@ -10,7 +10,7 @@ const OUT = path.resolve(__dirname, '..');
 const CSS = fs.readFileSync(path.join(OUT, 'assets/css/style.css'), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').replace(/\n\s*\n/g, '\n').trim();
 const TODAY = '2026-10-26';
 const CSS_V = '1';
-const JS_V = '6';
+const JS_V = '7';
 
 const SITE = {
   // Canonical host is www: Vercel serves production on www and 308-redirects the apex there.
@@ -18,8 +18,8 @@ const SITE = {
   name: 'Lachgas Dienst Amsterdam',
   alt: 'Lachgasdienst Amsterdam',
   tagline: 'Lachgas bezorgen in Amsterdam · 24/7 · binnen 20-30 min',
-  wa: '31684570611',
-  waDisplay: '+31 6 84 57 06 11',
+  wa: '31684626182',
+  waDisplay: '+31 6 84 62 61 82',
   email: 'info@lachgasdienstamsterdam.nl',
   ogImage: '/assets/img/og-image.jpg',
 };
